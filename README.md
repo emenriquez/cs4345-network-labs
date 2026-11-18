@@ -18,6 +18,7 @@ https://emenriquez.github.io/cs4345-network-labs/img/<file>.png
 | `img/vpn-4-subnets` | Cross-Organization Tunnel lab, Part 4 | Why the tunnel gets its own subnet |
 | `img/vpn-5-encapsulation` | Cross-Organization Tunnel lab, Part 5 | A packet inside a packet |
 | `img/vpn-6-firewall` | Cross-Organization Tunnel lab, Part 6 | What the security group lets in |
+| `img/vpn-7-company` | Join the Company Network (optional challenge) | Hub-and-spoke: every branch tunnels to HQ |
 
 Each figure has an editable `.svg` source and a `.png` export (1520 px wide). To update a figure, edit the SVG and re-export:
 
