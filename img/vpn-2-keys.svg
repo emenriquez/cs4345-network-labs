@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Lato, Arial, sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ba372a"/></marker>
+</defs>
+<rect width="760" height="330" fill="#ffffff"/>
+<!-- Peer A -->
+<rect x="10" y="15" width="250" height="260" rx="8" fill="#f2f7fd" stroke="#1565c0" stroke-width="2"/>
+<text x="135" y="40" text-anchor="middle" font-size="15" font-weight="bold" fill="#202122">Peer A's VM</text>
+<rect x="30" y="58" width="210" height="56" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2"/>
+<text x="135" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#6a1b9a">A's private key</text>
+<text x="135" y="101" text-anchor="middle" font-size="12" fill="#202122">stays here, never shared</text>
+<rect x="30" y="128" width="210" height="56" rx="6" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+<text x="135" y="151" text-anchor="middle" font-size="14" font-weight="bold" fill="#202122">A's public key</text>
+<text x="135" y="171" text-anchor="middle" font-size="12" fill="#202122">made from the private key</text>
+<rect x="30" y="198" width="210" height="56" rx="6" fill="#fdecea" stroke="#ba372a" stroke-width="2"/>
+<text x="135" y="221" text-anchor="middle" font-size="14" font-weight="bold" fill="#ba372a">B's public key</text>
+<text x="135" y="241" text-anchor="middle" font-size="12" fill="#202122">received from B, goes in wg0.conf</text>
+<!-- Peer B -->
+<rect x="500" y="15" width="250" height="260" rx="8" fill="#f2f7fd" stroke="#1565c0" stroke-width="2"/>
+<text x="625" y="40" text-anchor="middle" font-size="15" font-weight="bold" fill="#202122">Peer B's VM</text>
+<rect x="520" y="58" width="210" height="56" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2"/>
+<text x="625" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="#6a1b9a">B's private key</text>
+<text x="625" y="101" text-anchor="middle" font-size="12" fill="#202122">stays here, never shared</text>
+<rect x="520" y="128" width="210" height="56" rx="6" fill="#ffffff" stroke="#555555" stroke-width="2"/>
+<text x="625" y="151" text-anchor="middle" font-size="14" font-weight="bold" fill="#202122">B's public key</text>
+<text x="625" y="171" text-anchor="middle" font-size="12" fill="#202122">made from the private key</text>
+<rect x="520" y="198" width="210" height="56" rx="6" fill="#fdecea" stroke="#ba372a" stroke-width="2"/>
+<text x="625" y="221" text-anchor="middle" font-size="14" font-weight="bold" fill="#ba372a">A's public key</text>
+<text x="625" y="241" text-anchor="middle" font-size="12" fill="#202122">received from A, goes in wg0.conf</text>
+<!-- private -> public (wg pubkey) -->
+<line x1="135" y1="114" x2="135" y2="126" stroke="#555555" stroke-width="2"/>
+<line x1="625" y1="114" x2="625" y2="126" stroke="#555555" stroke-width="2"/>
+<!-- exchange arrows -->
+<path d="M240,156 C360,156 400,226 518,226" fill="none" stroke="#ba372a" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M520,156 C400,156 360,226 242,226" fill="none" stroke="#ba372a" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="380" y="135" text-anchor="middle" font-size="13" font-weight="bold" fill="#ba372a">exchange public keys</text>
+<text x="380" y="152" text-anchor="middle" font-size="12" fill="#202122">(chat or email, Part 3)</text>
+<!-- footnote -->
+<text x="380" y="300" text-anchor="middle" font-size="13" fill="#202122">A public key is calculated from a private key (wg pubkey), but you can't go backwards.</text>
+<text x="380" y="320" text-anchor="middle" font-size="13" fill="#202122">That's why public keys are safe to send, and private keys never leave their VM.</text>
+</svg>

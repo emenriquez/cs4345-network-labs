@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" font-family="Lato, Arial, sans-serif">
+<defs>
+<marker id="ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+<marker id="no" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker>
+</defs>
+<rect width="760" height="270" fill="#ffffff"/>
+<text x="20" y="26" font-size="14" font-weight="bold" fill="#202122">From the internet (Peer B):</text>
+<!-- security group wall -->
+<rect x="400" y="40" width="26" height="200" fill="#455a64"/>
+<text x="413" y="258" text-anchor="middle" font-size="12" font-weight="bold" fill="#455a64">security group</text>
+<!-- VM -->
+<rect x="470" y="40" width="280" height="200" rx="8" fill="#f2f7fd" stroke="#1565c0" stroke-width="2"/>
+<text x="610" y="64" text-anchor="middle" font-size="15" font-weight="bold" fill="#202122">Peer A's VM</text>
+<!-- allowed path -->
+<line x1="20" y1="100" x2="466" y2="100" stroke="#2e7d32" stroke-width="3" marker-end="url(#ok)"/>
+<text x="30" y="88" font-size="13" fill="#202122">UDP to port 51820 (WireGuard, with the chat inside)</text>
+<circle cx="440" cy="122" r="13" fill="#2e7d32"/>
+<path d="M433,122 L438,128 L448,116" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="610" y="96" text-anchor="middle" font-size="13" fill="#202122">WireGuard unwraps it</text>
+<line x1="610" y1="104" x2="610" y2="124" stroke="#2e7d32" stroke-width="2.5" marker-end="url(#ok)"/>
+<rect x="500" y="128" width="220" height="40" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="610" y="153" text-anchor="middle" font-size="13" fill="#1b5e20">chat on port 9999 (via wg0)</text>
+<!-- blocked path -->
+<line x1="20" y1="200" x2="396" y2="200" stroke="#c62828" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#no)"/>
+<text x="30" y="188" font-size="13" fill="#202122">TCP to port 9999 on the public IP (no tunnel)</text>
+<circle cx="380" cy="222" r="13" fill="#c62828"/>
+<path d="M374,216 L386,228 M386,216 L374,228" stroke="#ffffff" stroke-width="3"/>
+<text x="610" y="200" text-anchor="middle" font-size="13" fill="#c62828">never arrives:</text>
+<text x="610" y="218" text-anchor="middle" font-size="13" fill="#c62828">no rule allows port 9999</text>
+</svg>

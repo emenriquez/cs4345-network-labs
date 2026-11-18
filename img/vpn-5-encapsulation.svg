@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="Lato, Arial, sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker>
+</defs>
+<rect width="760" height="320" fill="#ffffff"/>
+<!-- inner packet -->
+<text x="20" y="28" font-size="14" font-weight="bold" fill="#202122">1. What Peer B's chat program sends (inside the tunnel):</text>
+<rect x="20" y="40" width="200" height="54" rx="4" fill="#f2f7fd" stroke="#1565c0" stroke-width="2"/>
+<text x="120" y="62" text-anchor="middle" font-size="13" font-weight="bold" fill="#202122">IP header</text>
+<text x="120" y="82" text-anchor="middle" font-size="12" fill="#202122">10.200.0.2 → 10.200.0.1</text>
+<rect x="220" y="40" width="150" height="54" rx="4" fill="#f2f7fd" stroke="#1565c0" stroke-width="2"/>
+<text x="295" y="62" text-anchor="middle" font-size="13" font-weight="bold" fill="#202122">TCP header</text>
+<text x="295" y="82" text-anchor="middle" font-size="12" fill="#202122">to port 9999</text>
+<rect x="370" y="40" width="200" height="54" rx="4" fill="#ffffff" stroke="#1565c0" stroke-width="2"/>
+<text x="470" y="72" text-anchor="middle" font-size="13" fill="#202122">"hello from Peer B"</text>
+<!-- arrow -->
+<line x1="295" y1="100" x2="295" y2="150" stroke="#2e7d32" stroke-width="3" marker-end="url(#arr)"/>
+<text x="310" y="122" font-size="13" font-weight="bold" fill="#1b5e20">2. WireGuard encrypts the whole packet</text>
+<text x="310" y="140" font-size="13" font-weight="bold" fill="#1b5e20">and wraps it in a new one</text>
+<!-- outer packet -->
+<text x="20" y="176" font-size="14" font-weight="bold" fill="#202122">3. What actually crosses the internet:</text>
+<rect x="20" y="188" width="200" height="54" rx="4" fill="#eeeeee" stroke="#555555" stroke-width="2"/>
+<text x="120" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#202122">IP header</text>
+<text x="120" y="230" text-anchor="middle" font-size="12" fill="#202122">198.51.100.7 → 203.0.113.25</text>
+<rect x="220" y="188" width="150" height="54" rx="4" fill="#eeeeee" stroke="#555555" stroke-width="2"/>
+<text x="295" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#202122">UDP header</text>
+<text x="295" y="230" text-anchor="middle" font-size="12" fill="#202122">to port 51820</text>
+<rect x="370" y="188" width="370" height="54" rx="4" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="555" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1b5e20">encrypted copy of packet 1</text>
+<text x="555" y="230" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#1b5e20">x9#fQ0!m7Lw$2pZ@r8...</text>
+<!-- brackets / notes -->
+<path d="M20,252 L20,260 L370,260 L370,252" fill="none" stroke="#555555" stroke-width="1.5"/>
+<text x="195" y="280" text-anchor="middle" font-size="13" fill="#202122">The internet and the security group only see this part:</text>
+<text x="195" y="298" text-anchor="middle" font-size="13" fill="#202122">two public IPs and UDP port 51820</text>
+<path d="M370,252 L370,260 L740,260 L740,252" fill="none" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="555" y="280" text-anchor="middle" font-size="13" fill="#1b5e20">Only Peer A's WireGuard can unwrap this</text>
+<text x="555" y="298" text-anchor="middle" font-size="13" fill="#1b5e20">and hand "hello" to the chat on port 9999</text>
+</svg>

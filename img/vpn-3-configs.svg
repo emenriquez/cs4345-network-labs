@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="Lato, Arial, sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ba372a"/></marker>
+</defs>
+<rect width="760" height="390" fill="#ffffff"/>
+<!-- titles -->
+<text x="155" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#202122">Peer A's wg0.conf</text>
+<text x="605" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#202122">Peer B's wg0.conf</text>
+<text x="605" y="40" text-anchor="middle" font-size="12" fill="#555555">(B's VM public IP: 198.51.100.7)</text>
+<!-- A card -->
+<rect x="10" y="50" width="290" height="125" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2"/>
+<rect x="10" y="185" width="290" height="125" rx="6" fill="#fdecea" stroke="#ba372a" stroke-width="2"/>
+<g font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#202122">
+<text x="22" y="74" font-weight="bold">[Interface]</text>
+<text x="22" y="100">PrivateKey = A's private key</text>
+<text x="22" y="126">Address = 10.200.0.1/24</text>
+<text x="22" y="152">ListenPort = 51820</text>
+<text x="22" y="209" font-weight="bold">[Peer]</text>
+<text x="22" y="235">PublicKey = B's public key</text>
+<text x="22" y="261">Endpoint = 198.51.100.7:51820</text>
+<text x="22" y="287">AllowedIPs = 10.200.0.2/32</text>
+</g>
+<!-- B card -->
+<rect x="460" y="50" width="290" height="125" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="2"/>
+<rect x="460" y="185" width="290" height="125" rx="6" fill="#fdecea" stroke="#ba372a" stroke-width="2"/>
+<g font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#202122">
+<text x="472" y="74" font-weight="bold">[Interface]</text>
+<text x="472" y="100">PrivateKey = B's private key</text>
+<text x="472" y="126">Address = 10.200.0.2/24</text>
+<text x="472" y="152">ListenPort = 51820</text>
+<text x="472" y="209" font-weight="bold">[Peer]</text>
+<text x="472" y="235">PublicKey = A's public key</text>
+<text x="472" y="261">Endpoint = 203.0.113.25:51820</text>
+<text x="472" y="287">AllowedIPs = 10.200.0.1/32</text>
+</g>
+<!-- section labels -->
+<text x="292" y="74" text-anchor="end" font-size="12" font-weight="bold" fill="#6a1b9a">about YOU</text>
+<text x="292" y="209" text-anchor="end" font-size="12" font-weight="bold" fill="#ba372a">about YOUR PARTNER</text>
+<text x="742" y="74" text-anchor="end" font-size="12" font-weight="bold" fill="#6a1b9a">about YOU</text>
+<text x="742" y="209" text-anchor="end" font-size="12" font-weight="bold" fill="#ba372a">about YOUR PARTNER</text>
+<!-- arrows: B's [Interface] facts become A's [Peer] lines -->
+<path d="M458,96 C390,96 370,231 302,231" fill="none" stroke="#ba372a" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M458,122 C380,122 380,283 302,283" fill="none" stroke="#ba372a" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M458,148 C400,148 360,257 302,257" fill="none" stroke="#ba372a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="380" y="330" text-anchor="middle" font-size="13" fill="#202122">The red arrows show B's facts becoming A's [Peer] section:</text>
+<text x="380" y="350" text-anchor="middle" font-size="13" fill="#202122">B's public key, B's public IP + port, and B's tunnel IP.</text>
+<text x="380" y="372" text-anchor="middle" font-size="13" fill="#202122">The same thing happens in the other direction for B's [Peer] section.</text>
+</svg>
