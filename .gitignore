@@ -1,0 +1,21 @@
+# Never publish: exams, grading, student work, instructor kits, secrets
+exams/
+F26/
+samples/
+*Sample*
+*_sample*
+hq/
+*.csv
+*.xlsx
+**/private/
+**/anon/
+**/results/
+EvaluationNotes.*
+*Instructor*
+*.pem
+*.key
+*.env
+hq_secret
+wg0.conf
+_site/
+.jekyll-cache/

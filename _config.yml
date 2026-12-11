@@ -1,0 +1,15 @@
+title: CSCI-4345 Computer Networks
+description: Course materials for CSCI-4345 Computer Networks
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+search_enabled: true
+exclude:
+  - README.md
+  - img/README.md
+  - CONTRIBUTING.md
+  - teaching/private
