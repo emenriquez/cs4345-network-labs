@@ -1,6 +1,7 @@
 ---
-title: "Lab: What is Actually Visible on the Network?"
+title: "Data Visibility"
 parent: Labs and assignments
+nav_order: 2
 ---
 
 # Lab: What is Actually Visible on the Network?

@@ -1,6 +1,7 @@
 ---
-title: "Packet Tracer: TCP vs. UDP (HW)"
+title: "Packet Tracer: TCP vs. UDP"
 parent: "Labs and assignments"
+nav_order: 10
 ---
 
 # Packet Tracer: TCP vs. UDP (HW)

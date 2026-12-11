@@ -1,6 +1,7 @@
 ---
-title: "Lab: Geolocation and CDN"
+title: "Geolocation and CDN"
 parent: Labs and assignments
+nav_order: 7
 ---
 
 # Lab: Geolocation and CDN

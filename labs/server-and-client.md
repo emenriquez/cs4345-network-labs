@@ -1,6 +1,7 @@
 ---
-title: "Lab: Server and Client"
+title: "Server and Client"
 parent: "Labs and assignments"
+nav_order: 5
 ---
 
 # Lab: Server and Client

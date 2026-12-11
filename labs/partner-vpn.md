@@ -1,6 +1,7 @@
 ---
-title: "Lab: Partner VPN (Cross-Organization Tunnel)"
+title: "Partner VPN"
 parent: "Labs and assignments"
+nav_order: 19
 ---
 
 # Lab: Partner VPN (Cross-Organization Tunnel)
@@ -17,12 +18,12 @@ You will do this with **WireGuard**, a modern VPN (Virtual Private Network). It 
 
 **Quick links:** [our AWS Academy course](https://awsacademy.instructure.com/courses/187061) · [Launch AWS Academy Learner Lab](https://awsacademy.instructure.com/courses/187061/modules/items/18483553)
 
-**How to read the commands below:** values in color are examples that you must replace.
+**How to read the commands below:** values written as `PASTE_..._HERE` are placeholders that you must replace.
 
-- Purple = something from **your own** VM (your private key).
-- Red = something **your partner** sends you (their public key and their VM's public IP). The IPs 203.0.113.25 and 198.51.100.7 are only examples.
+- `PASTE_YOUR_PRIVATE_KEY_HERE` is something from **your own** VM (your private key).
+- `PASTE_YOUR_PARTNERS_PUBLIC_KEY_HERE` and the `Endpoint` address are things **your partner** sends you (their public key and their VM's public IP). The IPs 203.0.113.25 and 198.51.100.7 are only examples.
 
-Replace only the colored text and keep the rest of the line as it is (for example `Endpoint =`  and `:51820` stay).
+Replace only those values and keep the rest of the line as it is (for example `Endpoint =` and `:51820` stay).
 
 ## Part 1: The Negotiation (with your partner)
 
@@ -106,7 +107,7 @@ Each config file has two halves: `[Interface]` describes **you**, and `[Peer]` d
    ```
    sudo nano /etc/wireguard/wg0.conf
    ```
-3. Type in the configuration for your role and replace the three colored values. In the example, Peer A's VM is at 203.0.113.25 and Peer B's VM is at 198.51.100.7.
+3. Type in the configuration for your role and replace the three placeholder values (the private key, your partner's public key and your partner's `Endpoint` IP). In the example, Peer A's VM is at 203.0.113.25 and Peer B's VM is at 198.51.100.7.
 
    ### If you are Peer A (10.200.0.1):
 
@@ -236,7 +237,7 @@ Notice that Peer A's screen says something like `Connection received on 10.200.0
 | What you see | What to check |
 | --- | --- |
 | `wg-quick up` fails with an error about a key | A `PASTE_..._HERE` placeholder is still in the file, or a key was pasted with extra spaces or missing its `=` at the end. Fix it with `sudo nano /etc/wireguard/wg0.conf`. |
-| Ping gets no replies and `sudo wg show` has no "latest handshake" (often with `transfer: 0 B received`) | Your VM keeps trying to reach your partner, but nothing comes back. Check:   - Did **both** of you add the UDP 51820 rule and run `wg-quick up`? - Is `Endpoint` your partner's **current** public IP? (It changes every Start Lab.) - Is `PublicKey` your **partner's** public key, not your own? |
+| Ping gets no replies and `sudo wg show` has no "latest handshake" (often with `transfer: 0 B received`) | Your VM keeps trying to reach your partner, but nothing comes back. Check: (1) did **both** of you add the UDP 51820 rule and run `wg-quick up`? (2) is `Endpoint` your partner's **current** public IP (it changes every Start Lab)? (3) is `PublicKey` your **partner's** public key, not your own? |
 | You changed `wg0.conf` | Restart the tunnel: `sudo wg-quick down wg0` then `sudo wg-quick up wg0` |
 | Ping works but the chat doesn't connect | The listener must start first, and the talker must use the listener's **tunnel IP** and the same port (9999). |
 

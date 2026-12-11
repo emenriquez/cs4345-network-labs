@@ -1,6 +1,7 @@
 ---
-title: "Lab: CIDR and Subnets"
+title: "CIDR and Subnets"
 parent: Labs and assignments
+nav_order: 11
 ---
 
 # Lab: CIDR and Subnets

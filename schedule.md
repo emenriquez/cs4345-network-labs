@@ -8,12 +8,14 @@ nav_order: 2
 Fall 2026 section (CSCI-4345-01). Times are America/Chicago, 11:59 PM unless noted. All are 100 pts except where noted.
 
 ## Chapter 1
+
 | Item | Due | Brightspace attachments |
 |---|---|---|
 | [Hello Python! (HW)](labs/hello-python.md) | Sep 1 | none |
 | Wireshark 1 - Intro (HW) (a Brightspace quiz item, not a dropbox) | n/a | n/a |
 
 ## Chapter 2
+
 | Item | Due | Brightspace attachments |
 |---|---|---|
 | [Lab: Data Visibility over the network](labs/data-visibility.md) | Sep 8 | telnet-cooked.pcap, sip-rtp-g711.pcap, http-ethereal-trace-5.pcap, http_with_jpegs.pcap |
@@ -24,6 +26,7 @@ Fall 2026 section (CSCI-4345-01). Times are America/Chicago, 11:59 PM unless not
 | [Lab: Geolocation and CDN](labs/geolocation-and-cdn.md) | Oct 6 | Networks4345_GeolocationAndCDN.pdf |
 
 ## Chapter 3
+
 | Item | Due | Brightspace attachments |
 |---|---|---|
 | [Lab: Cloud VM (AWS Academy)](labs/cloud-vm.md) | Oct 15 | none |
@@ -32,6 +35,7 @@ Fall 2026 section (CSCI-4345-01). Times are America/Chicago, 11:59 PM unless not
 | RDT/TCP Sequence Logic Practice (HW), quiz | n/a | n/a |
 
 ## Chapter 4/5
+
 | Item | Due | Brightspace attachments |
 |---|---|---|
 | [Lab: CIDR and Subnets](labs/cidr-and-subnets.md) | Oct 29 | Networks4345_Subnetting_v1.pdf |
@@ -45,6 +49,7 @@ Fall 2026 section (CSCI-4345-01). Times are America/Chicago, 11:59 PM unless not
 | Quiz - NAT + IPv6 (HW), quiz | n/a | n/a |
 
 ## Final Project
+
 | Item | Due |
 |---|---|
 | [Network Application Project](project/final-project.md) (teams of up to 2) | Dec 7 |

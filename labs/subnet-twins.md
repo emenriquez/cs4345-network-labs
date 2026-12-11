@@ -1,6 +1,7 @@
 ---
-title: "Lab: Subnet Twins"
+title: "Subnet Twins"
 parent: "Labs and assignments"
+nav_order: 12
 ---
 
 # Lab: Subnet Twins
@@ -21,9 +22,9 @@ Last week we worked out subnets on paper. Today we do it on two real machines: y
 
 **How to read the commands below:** all addresses in this handout are examples. Use the real values from your table.
 
-- **Your VM** (shown in red in the Brightspace version). 203.0.113.25 is its public IPv4 address (EC2 → Instances; it changes every time you Start Lab). 172.31.23.45/20 is its private IPv4 address and prefix length, as `ip addr` prints it.
-- **Your partner's VM** (blue): public 198.51.100.77, private 172.31.37.210/20.
-- **Your partner's laptop** (green) as the internet sees it: 192.0.2.140.
+- **Your VM:** 203.0.113.25 is its public IPv4 address (EC2 → Instances; it changes every time you Start Lab). 172.31.23.45/20 is its private IPv4 address and prefix length, as `ip addr` prints it.
+- **Your partner's VM:** public 198.51.100.77, private 172.31.37.210/20.
+- **Your partner's laptop** as the internet sees it: 192.0.2.140.
 
 ### Before we start (about 10 minutes, mostly waiting)
 

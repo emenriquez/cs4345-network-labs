@@ -5,4 +5,6 @@ has_children: true
 permalink: /project/
 ---
 
+# Final project
+
 The final course project.

@@ -1,0 +1,3 @@
+// Let long titles wrap instead of being clipped in the header.
+.site-title { white-space: normal; line-height: 1.2; }
+.site-header { height: auto; min-height: 3.75rem; }
