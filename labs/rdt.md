@@ -1,6 +1,7 @@
 ---
-title: "Lab: RDT, Reliability of Data over UDP"
+title: "RDT"
 parent: "Labs and assignments"
+nav_order: 9
 ---
 
 # Lab: RDT, Reliability of Data over UDP

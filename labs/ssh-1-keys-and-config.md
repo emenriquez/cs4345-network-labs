@@ -1,6 +1,7 @@
 ---
-title: "Lab: SSH 1, Keys and Config"
+title: "SSH 1: Keys and Config"
 parent: "Labs and assignments"
+nav_order: 13
 ---
 
 # Lab: SSH 1, Keys and Config

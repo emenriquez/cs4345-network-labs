@@ -1,6 +1,7 @@
 ---
-title: "Lab: Install Packet Tracer"
+title: "Install Packet Tracer"
 parent: Labs and assignments
+nav_order: 3
 ---
 
 # Lab: Install Packet Tracer

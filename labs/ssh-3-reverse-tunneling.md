@@ -1,6 +1,7 @@
 ---
-title: "Lab: SSH 3, Reverse Tunneling"
+title: "SSH 3: Reverse Tunneling"
 parent: "Labs and assignments"
+nav_order: 17
 ---
 
 # Lab: SSH 3, Reverse Tunneling

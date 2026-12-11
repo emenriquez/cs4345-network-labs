@@ -1,6 +1,7 @@
 ---
-title: "Hello Python! (HW)"
+title: "Hello Python"
 parent: Labs and assignments
+nav_order: 1
 ---
 
 # Hello Python! (HW)

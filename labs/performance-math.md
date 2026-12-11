@@ -1,6 +1,7 @@
 ---
-title: "Performance Math (HW)"
+title: "Performance Math"
 parent: Labs and assignments
+nav_order: 4
 ---
 
 # Performance Math (HW)

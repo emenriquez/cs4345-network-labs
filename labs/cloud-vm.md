@@ -1,6 +1,7 @@
 ---
-title: "Lab: Cloud VM on AWS Academy"
+title: "Cloud VM"
 parent: "Labs and assignments"
+nav_order: 8
 ---
 
 # Lab: Cloud VM on AWS Academy
@@ -123,7 +124,7 @@ EC2 (Elastic Compute Cloud) is the AWS service for virtual machines. AWS calls e
    1. Mac/Linux: `ssh -i ~/.ssh/labsuser.pem ubuntu@203.0.113.25`
    2. Windows (PowerShell): `ssh -i $HOME\.ssh\labsuser.pem ubuntu@203.0.113.25`
 
-   Replace the red part with your own address: just the numbers and dots, with no brackets or spaces. 203.0.113.25 is only an example and won't work.
+   Replace the example address with your own address: just the numbers and dots, with no brackets or spaces. 203.0.113.25 is only an example and won't work.
 2. The username is always `ubuntu` on Ubuntu VMs in AWS (not your name).
 3. The first time, `ssh` asks "Are you sure you want to continue connecting?". Type `yes` to trust the server's fingerprint. We will talk about what that means when we cover SSH.
 4. Your prompt changes to something like `ubuntu@ip-172-31-xx-xx:~$` - you're in!

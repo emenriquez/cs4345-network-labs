@@ -1,6 +1,7 @@
 ---
-title: "Lab: SSH 2, Port Forwarding"
+title: "SSH 2: Port Forwarding"
 parent: "Labs and assignments"
+nav_order: 14
 ---
 
 # Lab: SSH 2, Port Forwarding

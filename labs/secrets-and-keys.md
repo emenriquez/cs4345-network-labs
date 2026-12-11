@@ -1,6 +1,7 @@
 ---
-title: "Concept Activity: Secrets and Keys (HW)"
+title: "Secrets and Keys"
 parent: Labs and assignments
+nav_order: 16
 ---
 
 # Concept Activity: Secrets and Keys (HW)

@@ -1,6 +1,7 @@
 ---
-title: "Packet Tracer: IP Addresses (HW)"
+title: "Packet Tracer: IP Addresses"
 parent: "Labs and assignments"
+nav_order: 15
 ---
 
 # Packet Tracer: IP Addresses (HW)

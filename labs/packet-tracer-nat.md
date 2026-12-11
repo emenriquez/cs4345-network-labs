@@ -1,6 +1,7 @@
 ---
-title: "Packet Tracer: Configuring NAT (HW)"
+title: "Packet Tracer: NAT"
 parent: "Labs and assignments"
+nav_order: 18
 ---
 
 # Packet Tracer: NAT (HW)

@@ -1,6 +1,7 @@
 ---
-title: "Packet Tracer: DNS (HW)"
+title: "Packet Tracer: DNS"
 parent: "Labs and assignments"
+nav_order: 6
 ---
 
 # Packet Tracer: DNS (HW)
